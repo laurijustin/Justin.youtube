@@ -1,0 +1,32 @@
+
+.sidebar
+{ position: fixed; /* KEEPS SIDEBAR STUCK & NOT DISSAPEAR WHEN SCROLLING. */
+  left: 0;
+  bottom: 0; 
+  top: 60px; /* KEEPS SIDEBAR FROM GOING UNDER THE HEADER BAR */
+  width: 72px; /* SETS THE WIDTH OF THE SIDEBAR */
+  background-color: white; /* SETS THE BACKGROUND COLOR OF THE SIDEBAR */
+  z-index: 200; /* (SEE .header z-index: 100) AS 200 MAKES SIDEBAR COVER INTO THE HEADER*/
+  padding-top: 5px;} /* ADDS SPACE BETWEEN SIDEBAR & HEADER */
+
+  .sidebar-link /* ALL SIX LINKS= HOME, EXPLORE, SUBSCRIPTIONS, ORIGINALS, YOUTUBE MUSIC, LIBRARY */
+{ background-color: lightgray; /* SETS THE BACKGROUND COLOR OF EACH LINK IN THE SIDEAR */
+  height: 80px; /* SETS THE HEIGHT OF EACH LINK IN THE SIDEAR */
+  display: flex; /* KEEPS THE IMG ICONS IN THE CENTER OF THE SIDEBAR LINK */
+  justify-content: center; /* KEEPS ICONS CENTERED IN THIER DIV CONT */
+  align-items: center; /* KEEPS ICONS CENTERED IN THIER DIV CONT */
+  flex-direction: column; /* forces the icon text under the icon pictures */
+  cursor: pointer;} /* CHANGES THE CURSOR TO A POINTER WHEN HOVERING OVER THE SIDEBAR LINKS */
+
+.sidebar-link:hover /* CHANGES THE BACKGROUND COLOR OF EACH LINK WHEN HOVERED OVER */ 
+{ background-color: red; } 
+
+.sidebar-link img /* ALL THE SIDE BAR IMAGES SIZE */
+{ height: 30px; /* ADJUSTS THE SIZE OF THE ICONS */
+  margin-bottom: 4px;} /* ADDS SPACE BETWEEN THE ICON AND THE TEXT */
+
+.sidebar-link div /* ALL THE SIDE BAR TEXTS */
+{ font-size: 8px;
+  font-family: arial, helvetica;
+ }
+  

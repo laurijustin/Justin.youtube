@@ -1,0 +1,152 @@
+.header  
+ { height: 55px; /* THIS SETS THE HEIGHT OF THE HEADER BAR */
+  display: flex; /* ALLOWS THE SEARCHBAR TO MOVE LONG AND SHORT AS THE WP IS BEING RESIZED FROM LEFT TO RIGHT. */
+  flex-direction: row;
+  justify-content: space-between; /* KEEPS EVERYTHING CENTERED WHEN WP IS BEING RESIZED */
+  position: fixed; /* KEEPS THE HEADER BAR FIXED AT THE TOP OF THE WP SO IT DOESNT DISSAPPEAR WHEN SCOLLING DOWN. */
+  top: 0; /* KEEPS THE HEADER BAR AT THE TOP OF THE WP */
+  left: 0; /* KEEPS THE HEADER BAR AT THE LEFT EDGE OF THE WP */
+  right: 0; /* KEEPS THE HEADER BAR AT THE RIGHT EDGE OF THE WP */
+  z-index: 100; /* KEEPS THE HEADER BAR IN FRONT OF THE SIDEBAR ( WHICH HAS A Z-INDEX OF 0) */
+  background-color: white; /* DELETE BG COLOR AND C THE HEADER BAR ICONS APPEAR IN THE BIG PICS. */
+  border-bottom-width: 5px; /* THESE THREE ( WIDTH, STYLE & COLOR ADD A THIN LIGHT GREY BORDER UNDER THE HEADER BAR.) */
+  border-bottom-style: solid;
+  border-bottom-color: rgb(155, 30, 30);}
+  /* 4:57:30. ( GENERAL.CSS PADDING ADDS SPACE BETWEEN HEADER BAR THATS FIXED AND THE BIG PICS)  */
+
+.left-section /* LEFT SECTION CONTAINS HAMBURGER MENU & YOUTUBE LOGO */
+{ display: flex;
+  align-items: center;} /* KEEPS THE HAMBURGER MENU & YOUTUBE LOGO VERTICALLY CENTERED */
+.hamburger-menu /* CONTAINS YOUR HOME, SUBSCRIPTIONS, PLAYLIST ETC */
+{ height: 25px;
+  margin-left: 15px; /* ADDS SPACE BETWEEN LEFT EDGE OF WP & HAMBURGER MENU */
+  margin-right: 25px;} /* ADDS SPACE BETWEEN HAMBURGER MENU & YOUTUBE LOGO */
+.youtube-logo
+{ height: 20px;}
+    
+
+.middle-section /* CONTAINS SEARCH BAR, SEARCH BUTTON & VOICE SEARCH BUTTON */
+{ flex: 1; /* FLEX: 1 ALLOWS THE MIDDLE SECTION TO STRETCH AND SHRINK AS THE WP IS RESIZED */
+  margin-left: 70px; /* ADDS SPACE BETWEEN LEFT SECTION AND SEARCH BAR */
+  margin-right: 35px; /* SPACE BETWEEN SEARCHBAR & RIGHT SECTION */
+  max-width: 500px; /* MAX-WIDTH KEEPS THE SEARCH BAR FROM GETTING TOO BIG AS WP IS DRAGGED/EXPANDED */
+  display: flex; /* ALLOWS THE SEARCH BAR, SEARCH BUTTON, AND VOICE SEARCH BUTTON TO BE ON THE SAME LINE */ 
+  align-items: center;} /* KEEPS THE SEARCH BAR, SEARCH BUTTON, AND VOICE SEARCH BUTTON VERTICALLY CENTERED */ 
+.search-bar
+{ flex: 1; 
+height: 36px;
+padding-left: 12px ; /* ADDS SPACE BETWEEN PLACEHOLDER WORD & EDGE OF SEARCH BAR. */
+font-size: 16px; /* SETS THE SIZE OF THE WORDS IN THE SEARCH BAR */
+/*border-width: 2px;
+border-style: dashed;
+border-color: red;*/
+border: 2px solid lightskyblue; /* border: is a sorthand of the upper 3 lines. */
+border-radius: 7px; /* ROUNDS THE EDGES OF THE SEARCH BAR */
+box-shadow: inset 10px 10px 10px rgba(0,0,0,0.15); 
+width: 0;} /* ALLOWS SEARCHBAR TO SHRINK AS MUCH AS POSSIBLE SO THE RIGHT SECTION ICONS DONT DISSAPEAR. */
+.search-bar::placeholder/* THE TEXT THE USER TYPES IN SEARCH BAR */
+{ font-family: arial, helvetica;
+  font-size: 16px; }
+
+  .search-button
+{ height: 40px;
+  width: 70px; 
+  background-color: lightgray;
+  border-width: 3px;
+  border-style: dotted;
+  border-color: gray;
+  margin-left: -1px; /* TIGHTENS THE GAP BETWEEN SEARCH BAR & SEARCH ICON BOX */
+  margin-right: 8px;
+  position: relative;} /* ALLOWS THE TOOLTIP TO BE POSITIONED RELATIVE TO THE SEARCH BUTTON */
+
+.search-button, 
+.voice-search-button, 
+.upload-icon-container,
+.youtube-apps-icon-container 
+{ display: flex; /* KEEPS THE IMG ICONS IN THE CENTER OF THE SEARCH & VOICE SEARCH BUTTONS */
+  justify-content: center; /* KEEPS ICONS CENTERED IN THIER DIV CONT */
+  align-items: center;
+  position: relative;}  /* ALLOWS THE TOOLTIP TO BE POSITIONED RELATIVE TO THE SEARCH & VOICE SEARCH BUTTONS */
+  
+
+.search-button .tooltip, /* THESE ARE TOOLTIP BUTTONS, SEE BELOW FOR HOVER BUTTONS */
+.voice-search-button .tooltip, /* EVERYTHING BELOW APPLIES TO TOOLTIP BUTTONS */
+.upload-icon-container .tooltip,
+.youtube-apps-icon-container .tooltip
+{ position: absolute; 
+  background-color: rgb(103, 224, 67);
+  color: white;
+  padding-top: 8px;   
+  padding-bottom: 8px;
+  padding-left: 12px;
+  padding-right: 12px;
+  border-radius: 4px;
+  bottom: -20; /* KEEPS THE TOOLTIP AT THE BOTTOM OF THE BUTTON */
+  opacity: 0; /* HIDES THE TOOLTIP UNTIL THE MOUSE HOVERS OVER THE SEARCH BUTTON */
+  transition: opacity 0.75s;
+  pointer-events: none; /* KEEPS THE TOOLTIP FROM INTERFERING WITH THE ABILITY TO CLICK THE SEARCH BUTTON, AS IT DISSAPEARS WHEN MOUSE IS OFF SEARCH BUTTON */
+  white-space: nowrap;} /* KEEPS THE TOOLTIP COVERING THE BUTTONS ICON PICTURE */
+
+.search-button:hover .tooltip, /* WHEN THE MOUSE HOVERS OVER THE SEARCH BUTTON, THE TOOLTIP APPEARS */
+.voice-search-button:hover .tooltip, /* OPACITY APPLIED TO BOTH BUTTONS */
+.upload-icon-container:hover .tooltip,
+.youtube-apps-icon-container:hover .tooltip
+{ opacity: .7;}  
+
+.search-icon
+{ height: 30px;}  /* SIZE OF THE SEARCH MAGNIFYING GLASS IMG. */
+  /*margin-top: 4px; ADDS SPACE BETWEEN TOP EDGE OF SEARCH BUTTON & SEARCH ICON */
+.voice-search-button
+{ height: 40px;
+  width: 40px; 
+  border-radius: 20px;
+  background-color: lightgray;
+  border-width: 3px;}
+.voice-search-icon
+{ height: 25px;}
+  /* margin-top: 2px; ADDS SPACE BETWEEN TOP EDGE OF VOICE SEARCH BUTTON & VOICE SEARCH ICON */
+   
+
+.right-section
+{ width: 200px; 
+  margin-right: 24px; /* ADDS SPACE BETWEEN RIGHT EDGE OF WP & PROFILE PICTURE */
+  display: flex; /* ALLOWS THE ICONS TO BE ON THE SAME LINE */
+  align-items: center; /* KEEPS THE ICONS VERTICALLY CENTERED*/
+  justify-content: space-between; /* KEEPS THE ICONS SPACED OUT EVENLY ACROSS THE RIGHT SECTION */
+  flex-shrink: 0;} /* STOPS THE RIGHT SECTION FROM SHRINKING WHEN WP IS RESIZED */  
+  
+.upload-icon
+{ height: 25px;
+  margin-right: 20px;
+  margin-top: 15px;}   
+.youtube-apps-icon
+{ height: 25px;
+  margin-right: 20px;
+  margin-top: 15px;}
+.notifications-icon
+{ height: 25px;
+  margin-right: 25px;
+  margin-top: 15px;}
+.notifications-icon-container
+{ position: relative;} /* ALLOWS THE RED CIRCLE TO BE POSITIONED RELATIVE TO THE BELL ICON */
+
+.notifications-count
+{ position: absolute; /* KEEPS RED CIRCLE WITHIN CONTAINER */
+  top: 0; /* A NEGATIVE NUMBER PULLS THE RED CIRCLE DOWN FROM THE TOP OF ITS CONTAINER */
+  right: 0;
+  background-color: red;
+  color: white;
+  font-family: arial;
+  font-size: 12px;
+  padding-left: 5px;
+  padding-right: 5px;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  border-radius: 10px;} /* ROUNDS THE EDGES OF THE RED CIRCLE */
+
+
+.current-user-picture
+{ height: 40px;
+  width: 40px;
+  border-radius: 15px; /* ROUNDS THE EDGES OF THE PROFILE PICTURE */
+  margin-top: 12px;}

@@ -1,0 +1,66 @@
+
+    /* DISPLAY PROPERTY= 3 TYPES: BLOCK-ELEMENT= TAKES UP ENTIRE LINE, INLINE-BLOCK= TAKES ONLY AS MUCH SPACE AS NEEDED LIKE THE IMAGE AND INPUT ELEMENT. (NOT ENTIRE LINE). INLINE-ELEMENT= APPEARS IN A LINE OF TEXT <strong></strong> */
+  /* DIV IS A BLOCK WHICH TAKES UP ENTIRE LINE, but a div can be changed to inline block making  a small block around the content */
+  
+  .thumbnail-row
+  { margin-bottom: 8px;  /*  puts space between big pic and first line of text.*/
+    position: relative;} /* KEEPS THE TIME BOX STUCK TO THE BOTTOM OF MAIN PIC.*/
+  .thumbnail  /* SETS THE SHAPE OF THE MAIN PIC */
+  { width: 100%;} /* (in the grid) 100% keeps the main pic in the grid 1fr box or space. */
+  
+  .video-info-grid/* puts a nice purple dashed line box around little pic & paragraphs. ATTENTION! THE PURPLE BORDER FOR GRID ONLY SOWS IN ELEMENTS NOT ON WP, AS ITS JUST BLUE! */
+  { display: grid;
+    grid-template-columns: 50px 1fr;}/* 1fr= fills in the free space */
+
+  /*.channel-picture
+  { }
+
+  .video-info
+  {  } */
+
+  .profile-picture
+  { width: 40px; /* 100% WORKS AS WELL */
+    border-radius: 40px; } 
+
+  .video-title
+  { margin-top: 0;  /* ELIMINATES SPACE BETWEEN BIG PIC AND FIRST LINE OF TEXT */
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 20px; /* PUTS SPACE BETWEEN FIRST TWO LINES OF TEXT */
+    margin-bottom: 10px;} /* SPACE BETWEEN BOTTOM OF LAST TEXT ROW & VIDEO AUTHOR */
+    
+    .video-author,
+    .video-stats
+  { font-size: 12px; 
+    color: red;}
+
+    .video-author /* .VIDEO-AUTHOR IS ABOVE WITH STATS, U CAN DIRECTLY CHANGE HERE. */
+    { margin-bottom: 6px; } /* ADDS SPACE BETWEEN VIDEO AUTHOR AND THE STATS. */
+
+.video-grid /* (INHERITANCE) IN HTML, STARTIN @ VIDEO-GRID EVERTHING UNDERNEATH WILL BE UNDERLINED. BUT INHERITANCE ISNT PASSED TO EVERYTHING DEPENDING.*/
+{ display: grid;
+  grid-template-columns: 1fr 1fr 1fr;  /* 1fr is 3 grids side x side */
+  column-gap: 16px; /* SPACE BETWEEN THE MAIN PICS, VERTICALLY */
+  row-gap: 40px; /* SPACE BETWEEN THE MAIN PICS, HORIZONTALLY */
+  text-decoration: underline;  /* (INHERITANCE means all text in wp is underlined) */
+  border: 4px double darkgreen;}
+
+@media (max-width: 750px) /* ALLOWS THE MAIN PICS TO RESIZE AS WP IS EXPANDED OR CONTRACTED FROM TWO PICS TO 4, AS ITS SET WITHIN THE 600PX */
+{.video-grid { grid-template-columns: 1fr 1fr; }}
+
+@media (min-width: 751px) and (max-width: 999px) /* NOTICE THE ONE IN 751 & 999px */
+{.video-grid { grid-template-columns: 1fr 1fr 1fr; }}
+
+@media (min-width: 1000px)
+{.video-grid { grid-template-columns: 1fr 1fr 1fr 1fr; }}
+
+.video-time /* THIS IS THE BLACK BOX WITH THE TIME IN IT AT BOTTOM RIGHT OF THUMBNAIL PIC. THE CSS FOR IT IS IN VIDEO.CSS FILE. ( POSITION ABSOLUTE & POSITION RELATIVE ) */
+{ background-color: black;
+  color: white;
+  position: absolute; /* KEEPS THE TIME BOX STUCK TO THE BOTTOM OF MAIN PIC.*/
+  bottom: 8px; /* KEEPS THE TIME BOX 8PX FROM BOTTOM OF MAIN PIC */
+  right: 8px; /* KEEPS THE TIME BOX 8PX FROM RIGHT EDGE OF MAIN PIC */
+  /* margin: can replace the upper two lines */
+  padding: 6px 8px; /* 6px is the top & bottom, & the 8px is left & right. */
+  font-size: 18px;
+  border-radius: 4px;} /* ROUNDS THE EDGES OF THE TIME BOX */

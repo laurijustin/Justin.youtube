@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title> YOUTUBE.COM CLONE </title>
+
+  <link rel="stylesheet" href="styles/general.css"> <!-- LINK TO GENERAL.CSS FILE -->
+  <link rel="stylesheet" href="styles/header.css"> <!-- LINK TO HEADER.CSS FILE-->
+  <link rel="stylesheet" href="styles/video.css"> <!-- LINK TO VIDEO.CSS FILE-->
+  <link rel="stylesheet" href="styles/sidebar.css"> <!-- LINK TO SIDEBAR.CSS FILE-->
+</head>
+
+<body>
+<!-- HERE IS SOME FUN CALLED: SEMANTICS= FOR CERTAIN SEARCH ENGINES & ROBOTS, 
+ U CAN USE <header></header>, <nav></nav>, <main></main> & <section></section> IN PLACE OF DIVS ETC SEE 6:25:30 IN YOUTUBE PROJECT. -->
+<div class="header"><!-- MAIN HEADER AT TOP OF WP -->
+<!-- SEE 4:20:45 (HTML & CSS PROJECT) AS THE DIVS AND FLEXBOX IS EXPLAINED BETTER AS FLEXBOXES DONT GO DOWN TWO LAYERS, AS FLEXBOX CAN GO INSIDE OF DIVS -->  
+<div class="left-section">
+  <img class="hamburger-menu" src="icons/hamburger-menu.svg">
+  <img class="youtube-logo" src="icons/youtube-logo.svg">
+</div>
+    
+<div class="middle-section"> <!-- CONTAINS SEARCH BAR, SEARCH BUTTON & VOICE SEARCH BUTTON -->
+  
+  <input class="search-bar" type="search" placeholder="SEARCH">
+  <button class="search-button"><img class="search-icon" 
+    src="icons/search.svg"><div class="tooltip">Search</div></button>
+  <button class="voice-search-button"><img class="voice-search-icon" 
+    src="icons/voice-search-icon.svg"><div class="tooltip">Search with your voice</div></button>
+</div> <!-- END OF MIDDLE SECTION DIV -->
+      
+<div class="right-section"> <!-- CONTAINS UPLOAD ICON, YOUTUBE APPS ICON, NOTIFICATIONS ICON & CURRENT USER PICTURE -->
+  
+  <div class="upload-icon-container"> <!-- CONTAINER FOR UPLOAD ICON, JUST THE BOX.-->
+    <img class="upload-icon" src="icons/upload.svg"> 
+    <div class="tooltip">UPLOAD</div> <!-- VIDEO CAMERA WITH A + INSIDE -->
+  </div> <!-- END OF UPLOAD ICON-CONTAINER -->
+
+  <div class="youtube-apps-icon-container"> <!-- CONTAINER FOR 9 DOTS IN A SQUARE ICON --> 
+    <img class="youtube-apps-icon" src="icons/youtube-apps.svg">  <!-- 9 DOTS IN A SQUARE -->
+    <div class="tooltip"> APPS</div> <!-- 9 TINY SQUARES ICON -->  
+  </div> <!-- END OF YOUTUBE-APPS ICON-CONTAINER -->
+
+  <div class="notifications-icon-container"> <!-- CONTAINER FOR BELL ICON -->
+    <img class="notifications-icon" src="icons/notifications.svg"> <!-- BELL ICON -->
+    <div class="notifications-count">3</div> <!-- (HEADER.CSS) RED CIRCLE WITH NUMBER IN IT -->
+  </div> <!-- END OF NOTIFICATIONS-ICON-CONTAINER SECTION -->
+
+<img class="current-user-picture" src="channel-pictures/my-channel.jpeg"> <!-- MY PROFILE PICTURE -->
+</div> <!-- END OF RIGHT SECTION DIV --> 
+</div> <!-- END OF HEADER DIV -->
+
+<div class="sidebar"> <!-- ( SEE SIDEBAR.CSS FILE) THIS DIV IS THE ENTIRE SIDE BAR ON LEFT OF WP -->
+    <div class="sidebar-link"> <img src="icons/home.svg">          <div>HOME</div>          </div>
+    <div class="sidebar-link"> <img src="icons/explore.svg">       <div>EXPLORE</div>       </div>
+    <div class="sidebar-link"> <img src="icons/subscriptions.svg"> <div>SUBSCRIPTIONS</div> </div>
+    <div class="sidebar-link"> <img src="icons/originals.svg">     <div>ORIGINALS</div>     </div>
+    <div class="sidebar-link"> <img src="icons/youtube-music.svg"> <div>YOUTUBE MUSIC</div> </div>
+    <div class="sidebar-link"> <img src="icons/library.svg">       <div>LIBRARY</div>       </div>
+</div>
+
+<div class="video-grid"> <!-- (SEE VIDEO.CSS .VIDEO-GRID) THIS DIV IS THE CONTAINER FOR ALL THE VIDEO PREVIEWS ON ENTIRE WP. -->
+  
+  <div class="video-preview"><!-- DIVS R BLOCK GOING ACROSS WP, UNTIL U SET IT AT 300PX.  -->
+      
+      <div class="thumbnail-row"> <!-- THIS DIV IS THE BOX FOR THE MAIN PIC (THUMBNAIL) VERTICAL DIV. thumbnail-row puts space between big pic and first line of text. --> 
+      <img class="thumbnail" src="thumbnails/thumbnail-1.webp"><!-- class="" is up in styles to shape the thumbnail picture, <img attribute calls or finds a picture, src the file the pic is in, the / is a command to go into the folder where the file picture is in --> 
+      <div class="video-time">14:20</div> <!-- THIS IS THE BLACK BOX WITH THE TIME IN IT AT BOTTOM RIGHT OF THUMBNAIL PIC. THE CSS FOR IT IS IN VIDEO.CSS FILE. ( POSITION ABSOLUTE & POSITION RELATIVE ) --> 
+    </div> <!-- VERTICAL LAYOUT DIV -->
+<!-- ATTENTION !! THE GRID LESSON STARTS AT 3:30:45. GRIDS HAVE TO START IN THE CONTAINER DIV. -->  
+  <div class="video-info-grid"> <!-- THIS DIV CONTAINS THE PARAGRAPHS AND THE CHAN PIC MAKING A VERTICAL UP AND DOWN BOX. THE GRID STARTS HERE. -->
+        <div class="channel-picture"> <!-- BOX 4 CHANNEL PIC -->
+          <img class="profile-picture" src="channel-pictures/channel-1.jpeg"> <!-- INLINE BLOCKS FORCING THE PARAGRAPHS HORIZONTALLY. THE class="profile-picture" AT 50PX SHRUNK IT TO FIT BETTER. -->
+        </div>
+    
+        <div class="video-info"><!-- INLINE BLOCKS FORCING THE PARAGRAPHS HORIZONTALLY -->
+          <p class="video-title"> Talking Tech and AI with Google CEO Sundar Pichai! </p><!-- BLOCK BY DEFAULT, TAKES UP ENTIRE INE ON WP -->
+          <p class="video-author"> Marques Brownlee </p> <!-- BLOCK BY DEFAULT -->
+          <p class="video-stats"> 3.4M views · 6 months ago</p> <!-- BLOCK BY DEFAULT -->
+        </div>  
+  </div> <!-- VERTICAL LAYOUT DIV -->
+</div><!-- THIS IS THE ENDING DIV FOR THE ENTIRE CONTAINER -->
+
+ <div class="video-preview"><!-- DIVS R BLOCK GOING ACROSS WP, UNTIL U SET IT AT 300PX.  -->
+      
+      <div class="thumbnail-row"> <!-- THIS DIV IS THE BOX FOR THE MAIN PIC (THUMBNAIL) VERTICAL DIV. thumbnail-row puts space between big pic and first line of text. --> 
+      <img class="thumbnail" src="thumbnails/thumbnail-2.webp"><!-- class="" is up in styles to shape the thumbnail picture, <img attribute calls or finds a picture, src the file the pic is in, the / is a command to go into the folder where the file picture is in --> 
+      <div class="video-time">8:22</div> <!-- THIS IS THE BLACK BOX WITH THE TIME IN IT AT BOTTOM RIGHT OF THUMBNAIL PIC. THE CSS FOR IT IS IN VIDEO.CSS FILE. ( POSITION ABSOLUTE & POSITION RELATIVE ) --> 
+      </div> <!-- VERTICAL LAYOUT DIV -->
+  
+  <div class="video-info-grid"> <!-- THIS DIV CONTAINS THE PARAGRAPHS AND THE CHAN PIC MAKING A VERTICAL UP AND DOWN BOX -->
+        <div class="channel-picture"> <!-- BOX 4 CHANNEL PIC -->
+          <img class="profile-picture" src="channel-pictures/channel-2.jpeg"> <!-- INLINE BLOCKS FORCING THE PARAGRAPHS HORIZONTALLY. THE class="profile-picture" AT 50PX SHRUNK IT TO FIT BETTER. -->
+        </div>
+    
+        <div class="video-info"><!-- INLINE BLOCKS FORCING THE PARAGRAPHS HORIZONTALLY -->
+          <p class="video-title"> Try Not To Laugh Challenge #9 </p><!-- BLOCK BY DEFAULT, TAKES UP ENTIRE INE ON WP -->
+          <p class="video-author"> Markiplier </p> <!-- BLOCK BY DEFAULT -->
+          <p class="video-stats"> 19M views · 4 yrs ago</p> <!-- BLOCK BY DEFAULT -->
+        </div>  
+  </div> <!-- VERTICAL LAYOUT DIV -->
+ </div><!-- THIS IS THE ENDING DIV FOR THE ENTIRE CONTAINER -->
+
+<div class="video-preview"><!-- DIVS R BLOCK GOING ACROSS WP, UNTIL U SET IT AT 300PX.  -->
+      
+      <div class="thumbnail-row"> <!-- THIS DIV IS THE BOX FOR THE MAIN PIC (THUMBNAIL) VERTICAL DIV. thumbnail-row puts space between big pic and first line of text. --> 
+      <img class="thumbnail" src="thumbnails/thumbnail-3.webp"><!-- class="" is up in styles to shape the thumbnail picture, <img attribute calls or finds a picture, src the file the pic is in, the / is a command to go into the folder where the file picture is in --> 
+      <div class="video-time">9:13</div> <!-- THIS IS THE BLACK BOX WITH THE TIME IN IT AT BOTTOM RIGHT OF THUMBNAIL PIC. THE CSS FOR IT IS IN VIDEO.CSS FILE. ( POSITION ABSOLUTE & POSITION RELATIVE ) --> 
+      </div> <!-- VERTICAL LAYOUT DIV -->
+<!-- ATTENTION !! THE GRID LESSON STARTS AT 3:30:45. GRIDS HAVE TO START IN THE CONTAINER DIV. -->  
+  <div class="video-info-grid"> <!-- THIS DIV CONTAINS THE PARAGRAPHS AND THE CHAN PIC MAKING A VERTICAL UP AND DOWN BOX. THE GRID STARTS HERE. -->
+        <div class="channel-picture"> <!-- BOX 4 CHANNEL PIC -->
+          <img class="profile-picture" src="channel-pictures/channel-3.jpeg"> <!-- INLINE BLOCKS FORCING THE PARAGRAPHS HORIZONTALLY. THE class="profile-picture" AT 50PX SHRUNK IT TO FIT BETTER. -->
+        </div>
+    
+        <div class="video-info"><!-- INLINE BLOCKS FORCING THE PARAGRAPHS HORIZONTALLY -->
+          <p class="video-title">  Crazy Tik Toks Taken Moments Before DISASTER</p><!-- BLOCK BY DEFAULT, TAKES UP ENTIRE INE ON WP -->
+          <p class="video-author"> SSSniperwolf </p> <!-- BLOCK BY DEFAULT -->
+          <p class="video-stats"> 12M views · 1 year ago</p> <!-- BLOCK BY DEFAULT -->
+        </div>  
+  </div> <!-- VERTICAL LAYOUT DIV -->
+</div><!-- THIS IS THE ENDING DIV FOR THE ENTIRE CONTAINER -->
+
+<div class="video-preview"><!-- DIVS R BLOCK GOING ACROSS WP, UNTIL U SET IT AT 300PX.  -->
+      
+      <div class="thumbnail-row"> <!-- THIS DIV IS THE BOX FOR THE MAIN PIC (THUMBNAIL) VERTICAL DIV. thumbnail-row puts space between big pic and first line of text. --> 
+      <img class="thumbnail" src="thumbnails/thumbnail-4.webp"><!-- class="" is up in styles to shape the thumbnail picture, <img attribute calls or finds a picture, src the file the pic is in, the / is a command to go into the folder where the file picture is in --> 
+      <div class="video-time">22:09</div> <!-- THIS IS THE BLACK BOX WITH THE TIME IN IT AT BOTTOM RIGHT OF THUMBNAIL PIC. THE CSS FOR IT IS IN VIDEO.CSS FILE. ( POSITION ABSOLUTE & POSITION RELATIVE ) --> 
+      </div> <!-- VERTICAL LAYOUT DIV -->
+  
+  <div class="video-info-grid"> <!-- THIS DIV CONTAINS THE PARAGRAPHS AND THE CHAN PIC MAKING A VERTICAL UP AND DOWN BOX -->
+        <div class="channel-picture"> <!-- BOX 4 CHANNEL PIC -->
+          <img class="profile-picture" src="channel-pictures/channel-4.jpeg"> <!-- INLINE BLOCKS FORCING THE PARAGRAPHS HORIZONTALLY. THE class="profile-picture" AT 50PX SHRUNK IT TO FIT BETTER. -->
+        </div>
+    
+        <div class="video-info"><!-- INLINE BLOCKS FORCING THE PARAGRAPHS HORIZONTALLY -->
+          <p class="video-title"> The Simplest Math Problem No One Can Solve - Collatz Conjecture </p><!-- BLOCK BY DEFAULT, TAKES UP ENTIRE INE ON WP -->
+          <p class="video-author"> Veritasium </p> <!-- BLOCK BY DEFAULT -->
+          <p class="video-stats"> 18M views · 4 months ago</p> <!-- BLOCK BY DEFAULT -->
+        </div>  
+  </div> <!-- VERTICAL LAYOUT DIV -->
+</div><!-- THIS IS THE ENDING DIV FOR THE ENTIRE CONTAINER -->
+
+<div class="video-preview"><!-- DIVS R BLOCK GOING ACROSS WP, UNTIL U SET IT AT 300PX.  -->
+      
+      <div class="thumbnail-row"> <!-- THIS DIV IS THE BOX FOR THE MAIN PIC (THUMBNAIL) VERTICAL DIV. thumbnail-row puts space between big pic and first line of text. --> 
+      <img class="thumbnail" src="thumbnails/thumbnail-5.webp"><!-- class="" is up in styles to shape the thumbnail picture, <img attribute calls or finds a picture, src the file the pic is in, the / is a command to go into the folder where the file picture is in --> 
+      <div class="video-time">11:17</div> <!-- THIS IS THE BLACK BOX WITH THE TIME IN IT AT BOTTOM RIGHT OF THUMBNAIL PIC. THE CSS FOR IT IS IN VIDEO.CSS FILE. ( POSITION ABSOLUTE & POSITION RELATIVE ) --> 
+      </div> <!-- VERTICAL LAYOUT DIV -->
+<!-- ATTENTION !! THE GRID LESSON STARTS AT 3:30:45. GRIDS HAVE TO START IN THE CONTAINER DIV. -->  
+  <div class="video-info-grid"> <!-- THIS DIV CONTAINS THE PARAGRAPHS AND THE CHAN PIC MAKING A VERTICAL UP AND DOWN BOX. THE GRID STARTS HERE. -->
+        <div class="channel-picture"> <!-- BOX 4 CHANNEL PIC -->
+          <img class="profile-picture" src="channel-pictures/channel-5.jpeg"> <!-- INLINE BLOCKS FORCING THE PARAGRAPHS HORIZONTALLY. THE class="profile-picture" AT 50PX SHRUNK IT TO FIT BETTER. -->
+        </div>
+    
+        <div class="video-info"><!-- INLINE BLOCKS FORCING THE PARAGRAPHS HORIZONTALLY -->
+          <p class="video-title"> Kadane's Algorithm to Maximum Sum Subarray Problem </p><!-- BLOCK BY DEFAULT, TAKES UP ENTIRE INE ON WP -->
+          <p class="video-author"> CS Dojo </p> <!-- BLOCK BY DEFAULT -->
+          <p class="video-stats"> 519K views · 5 years ago</p> <!-- BLOCK BY DEFAULT -->
+        </div>  
+  </div> <!-- VERTICAL LAYOUT DIV -->
+</div><!-- THIS IS THE ENDING DIV FOR THE MAIN CONTTAINER -->
+
+<div class="video-preview"><!-- DIVS R BLOCK GOING ACROSS WP, UNTIL U SET IT AT 300PX.  -->
+      
+      <div class="thumbnail-row"> <!-- THIS DIV IS THE BOX FOR THE MAIN PIC (THUMBNAIL) VERTICAL DIV. thumbnail-row puts space between big pic and first line of text. --> 
+      <img class="thumbnail" src="thumbnails/thumbnail-6.webp"><!-- class="" is up in styles to shape the thumbnail picture, <img attribute calls or finds a picture, src the file the pic is in, the / is a command to go into the folder where the file picture is in --> 
+      <div class="video-time">19:59</div> <!-- THIS IS THE BLACK BOX WITH THE TIME IN IT AT BOTTOM RIGHT OF THUMBNAIL PIC. THE CSS FOR IT IS IN VIDEO.CSS FILE. ( POSITION ABSOLUTE & POSITION RELATIVE ) --> 
+      </div> <!-- VERTICAL LAYOUT DIV -->
+  
+  <div class="video-info-grid"> <!-- THIS DIV CONTAINS THE PARAGRAPHS AND THE CHAN PIC MAKING A VERTICAL UP AND DOWN BOX -->
+        <div class="channel-picture"> <!-- BOX 4 CHANNEL PIC -->
+          <img class="profile-picture" src="channel-pictures/channel-6.jpeg"> <!-- INLINE BLOCKS FORCING THE PARAGRAPHS HORIZONTALLY. THE class="profile-picture" AT 50PX SHRUNK IT TO FIT BETTER. -->
+        </div>
+    
+        <div class="video-info"><!-- INLINE BLOCKS FORCING THE PARAGRAPHS HORIZONTALLY -->
+          <p class="video-title"> Anythin You Can Fit In The Circle I'll Pay For </p><!-- BLOCK BY DEFAULT, TAKES UP ENTIRE INE ON WP -->
+          <p class="video-author"> Mr.Beast </p> <!-- BLOCK BY DEFAULT -->
+          <p class="video-stats"> 141M views · 1 yr ago</p> <!-- BLOCK BY DEFAULT -->
+        </div>  
+  </div> <!-- VERTICAL LAYOUT DIV -->
+</div><!-- THIS IS THE ENDING DIV FOR THE ENTIRE CONTAINER -->
+</div> 
+
+</body>
+</html>
